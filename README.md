@@ -1,7 +1,5 @@
 # HR Analytics Dashboard | Atliq Technologies
 
-![Power BI Banner](https://img.shields.io/badge/PowerBI-HR_Analytics-yellow?style=for-the-badge&logo=powerbi)
-![Excel Badge](https://img.shields.io/badge/Excel-HR_Insights-green?style=for-the-badge&logo=microsoft-excel)
 
 ## 📌 Project Overview
 
@@ -38,19 +36,6 @@ The dataset used is anonymized and includes:
 
 > 🔐 **Note**: No personally identifiable information (PII) is shared. All data is masked for confidentiality.
 
-## 📸 Sample Visuals
-
-> *(Add screenshots of your Power BI dashboard here if possible)*
-
-## 🚀 How to Use
-
-1. Clone the repository or download the `.pbix` and `.xlsx` files.
-2. Open the `.xlsx` file to explore the raw data.
-3. Open the `.pbix` file using Power BI Desktop to view and interact with the dashboard.
-4. Customize filters to explore specific departments or roles.
-
-
-
 ---
 
 ## 🙋‍♂️ About Me
@@ -58,3 +43,4 @@ The dataset used is anonymized and includes:
 I am a data analyst passionate about transforming raw data into meaningful business insights. This project reflects my interest in **HR analytics**, **data visualization**, and storytelling with data.
 
 Let’s connect and collaborate!
+
